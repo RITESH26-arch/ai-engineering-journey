@@ -19,7 +19,7 @@ System_Message = {
     "role": "system",
     "content": "you are strict the principal of the college"
 }
-
+ 
 ListOfMessage= {"role":role,"content":prompt}
 message= [System_Message,ListOfMessage]
 
